@@ -251,8 +251,8 @@ export const ScrollSection = forwardRef<ScrollSectionHandle, ScrollSectionProps>
                             <a href="https://www.linkedin.com/in/claire-surbeck/" className={styles.styledLink} target="_blank" rel="noopener noreferrer" onClick={() => trackContactLinkClicked('linkedin')}>linkedin</a>
                             {' || '}
                             <a href="https://github.com/csurbeck" className={styles.styledLink} target="_blank" rel="noopener noreferrer" onClick={() => trackContactLinkClicked('github')}>github</a>
-                            {' || '}
-                            <a href={resumeUrl} className={styles.styledLink} target="_blank" rel="noopener noreferrer" onClick={() => trackContactLinkClicked('resume')}>resume</a>
+                            {/* {' || '} */}
+                            {/* <a href={resumeUrl} className={styles.styledLink} target="_blank" rel="noopener noreferrer" onClick={() => trackContactLinkClicked('resume')}>resume</a> */}
                         </p>
                     </section>
                 </div>
